@@ -1,0 +1,2 @@
+# Keep Windows line endings in batch files on every download path
+*.bat -text
