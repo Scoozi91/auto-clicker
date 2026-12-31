@@ -1,6 +1,6 @@
 # Box Clicker
 
-A simple Windows auto-clicker that works from a list of steps. For each step you draw a box on the screen and give it a delay. When you press **Play**, the steps run in order. Each step waits its delay, plus or minus a random amount you choose, and then clicks a random spot inside its box.
+A free, simple Windows auto-clicker that works from a list of steps. For each step you draw a box on the screen and give it a delay. When you press **Play**, the steps run in order. Each step waits its delay, plus or minus a random amount you choose, and then clicks a random spot inside its box.
 
 - Left, right, middle or double click for each step
 - Each step clicks a random point in its box after a random delay
@@ -119,3 +119,9 @@ Press **▶ Play**. The main window hides so it can't cover your boxes, and a sm
 - **Boxes are in the wrong place.** Draw them again if you change your display scaling, resolution or monitor layout, because boxes are saved as screen pixel positions.
 
 Before automating a game or website, check whether its rules allow auto-clickers.
+
+---
+
+## License
+
+Box Clicker is free for anyone to download, use, change and share, under the [MIT License](LICENSE). If you share it or a modified version, keep the license notice with it.
