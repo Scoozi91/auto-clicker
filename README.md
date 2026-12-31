@@ -124,4 +124,4 @@ Before automating a game or website, check whether its rules allow auto-clickers
 
 ## License
 
-Box Clicker is free for anyone to download, use, change and share, under the [MIT License](LICENSE). If you share it or a modified version, keep the license notice with it.
+Box Clicker is free for anyone to download, use, change and share, but **it may not be sold**. That includes selling a modified version or charging for a service built on it. See [LICENSE](LICENSE) for the full terms, which are the MIT License with the Commons Clause added. If you share Box Clicker or a modified version, keep the license notice with it.
